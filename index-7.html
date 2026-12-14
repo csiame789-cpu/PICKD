@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="PICKD helps you compare products and make smarter buying decisions in Zambia and worldwide.">
+<meta name="theme-color" content="#101827">
+<title>PICKD — Better picks. Smarter buys.</title>
+<style>
+:root{--ink:#101827;--muted:#667085;--line:#e7eaf0;--paper:#f7f8fb;--lime:#c8f169;--blue:#315efb}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:#fff}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{height:72px;border-bottom:1px solid var(--line);display:flex;align-items:center;background:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between}.logo{font-size:25px;font-weight:950;letter-spacing:-1.5px}.logo span{color:var(--blue)}
+.navlinks{display:flex;gap:25px;font-size:14px;color:#475467}.navlinks a:hover{color:var(--blue)}
+.pill{background:var(--ink);color:#fff;border-radius:99px;padding:11px 17px;font-size:13px;font-weight:700}
+.hero{background:var(--ink);color:white;padding:76px 0 70px;overflow:hidden;position:relative}
+.hero:after{content:"";position:absolute;width:390px;height:390px;border-radius:50%;background:radial-gradient(circle,#315efb66,transparent 68%);right:-100px;top:-130px}
+.hero-inner{position:relative;z-index:1;max-width:730px}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--lime);font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--lime)}
+h1{font-size:clamp(42px,7vw,76px);line-height:.98;letter-spacing:-4px;margin:22px 0 18px;max-width:700px}
+h1 em{font-style:normal;color:var(--lime)}.hero p{color:#c3cada;font-size:17px;line-height:1.65;max-width:570px;margin:0 0 28px}
+.search{display:flex;max-width:570px;background:white;padding:6px;border-radius:12px;gap:5px}.search input{flex:1;min-width:0;border:0;outline:0;padding:12px;font-size:14px}.search button{border:0;background:var(--lime);color:var(--ink);font-weight:800;padding:0 20px;border-radius:8px}
+.trust{font-size:12px;color:#9ba6b8;margin-top:14px}
+section{padding:58px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:25px}.kicker{color:var(--blue);font-size:11px;font-weight:900;letter-spacing:1.5px;text-transform:uppercase}
+h2{font-size:30px;letter-spacing:-1.2px;margin:8px 0 0}.sub{color:var(--muted);font-size:14px;line-height:1.6;margin:8px 0 0}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.cat{border:1px solid var(--line);border-radius:15px;padding:20px;min-height:145px;transition:.2s;background:#fff}.cat:hover{transform:translateY(-3px);border-color:#b8c5ff;box-shadow:0 10px 25px #1018270c}.cat-icon{font-size:25px}.cat h3{font-size:16px;margin:18px 0 5px}.cat p{font-size:12px;color:var(--muted);margin:0}
+.featured{background:var(--paper)}.empty{border:1px dashed #cbd2df;background:#fff;border-radius:16px;padding:28px;display:flex;align-items:center;gap:18px}.empty-icon{width:54px;height:54px;border-radius:14px;background:#eef2ff;display:grid;place-items:center;font-size:25px;flex:none}.empty h3{margin:0 0 5px;font-size:16px}.empty p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:22px;border:1px solid var(--line);border-radius:14px}.num{font-size:12px;color:var(--blue);font-weight:900}.step h3{font-size:17px;margin:14px 0 7px}.step p{font-size:13px;color:var(--muted);line-height:1.6;margin:0}
+.disclosure{background:#f1f4fa;border-radius:12px;padding:17px 19px;font-size:12px;color:#596579;line-height:1.6;margin-top:35px}
+footer{background:var(--ink);color:#fff;padding:30px 0}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.foot small{color:#aab4c4;font-size:12px}
+@media(max-width:700px){.navlinks{display:none}.hero{padding:60px 0}.categories{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:1fr}.section-head{display:block}h1{letter-spacing:-2.5px}.empty{align-items:flex-start}.foot{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="logo" href="#">PICK<span>D</span></a><nav class="navlinks"><a href="#categories">Categories</a><a href="#how">How it works</a><a href="#about">About PICKD</a></nav><a class="pill" href="#categories">Explore picks ↗</a></div></header>
+<main>
+<section class="hero"><div class="wrap hero-inner"><div class="eyebrow"><span class="dot"></span> Independent buying guidance</div><h1>Better picks.<br><em>Smarter buys.</em></h1><p>We help you cut through the noise, compare products and choose what is actually worth your money — in Zambia and beyond.</p><form class="search" onsubmit="event.preventDefault();document.getElementById('categories').scrollIntoView({behavior:'smooth'});"><input aria-label="Search products" placeholder="What are you looking for?"><button type="submit">Explore</button></form><div class="trust">Clear comparisons · Practical advice · No confusing jargon</div></div></section>
+<section id="categories"><div class="wrap"><div class="section-head"><div><div class="kicker">Find your next pick</div><h2>Explore categories</h2><p class="sub">Start with what you need. We'll help you compare before you buy.</p></div></div><div class="categories">
+<a class="cat" href="#coming"><div class="cat-icon">📱</div><h3>Smartphones</h3><p>Compare features, value and everyday performance.</p></a>
+<a class="cat" href="#coming"><div class="cat-icon">🎧</div><h3>Audio & earbuds</h3><p>Find the right sound for your budget.</p></a>
+<a class="cat" href="#coming"><div class="cat-icon">🔋</div><h3>Power & charging</h3><p>Power banks, chargers and useful accessories.</p></a>
+<a class="cat" href="#coming"><div class="cat-icon">💻</div><h3>Laptops</h3><p>Options for study, work and business.</p></a>
+<a class="cat" href="#coming"><div class="cat-icon">🏠</div><h3>Home tech</h3><p>Practical technology for everyday living.</p></a>
+<a class="cat" href="#coming"><div class="cat-icon">⌚</div><h3>Wearables</h3><p>Smart watches and connected essentials.</p></a>
+<a class="cat" href="#coming"><div class="cat-icon">🎮</div><h3>Gaming</h3><p>Gear and accessories for play.</p></a>
+<a class="cat" href="#coming"><div class="cat-icon">✨</div><h3>More picks</h3><p>Discover useful products worth considering.</p></a>
+</div></div></section>
+<section class="featured" id="coming"><div class="wrap"><div class="section-head"><div><div class="kicker">The shortlist</div><h2>Research is underway</h2><p class="sub">We're building comparisons that put usefulness and value first.</p></div></div><div class="empty"><div class="empty-icon">🔎</div><div><h3>Our first product comparisons are coming soon.</h3><p>We won't invent ratings, prices or recommendations. Each guide will be added after checking product details, availability and value for money.</p></div></div></div></section>
+<section id="how"><div class="wrap"><div class="kicker">A clearer way to choose</div><h2>How PICKD works</h2><p class="sub" style="margin-bottom:25px">Simple guidance to help you make a confident decision.</p><div class="steps"><div class="step"><div class="num">01 / DISCOVER</div><h3>Tell us what matters</h3><p>Start with a category, need or budget. We focus on the details that affect everyday use.</p></div><div class="step"><div class="num">02 / COMPARE</div><h3>See the differences</h3><p>We explain key features, trade-offs and value so options are easier to understand.</p></div><div class="step"><div class="num">03 / DECIDE</div><h3>Choose with confidence</h3><p>Follow the retailer link when you're ready, and check the final price and terms before buying.</p></div></div><div class="disclosure" id="about"><strong>About affiliate links:</strong> PICKD may earn a commission when you buy through certain links, at no extra cost to you. This does not determine our comparisons. We aim to explain both strengths and limitations, and we will identify affiliate links clearly.</div></div></section>
+</main>
+<footer><div class="wrap foot"><a class="logo" href="#">PICK<span style="color:var(--lime)">D</span></a><small>© 2026 PICKD. Better picks. Smarter buys.</small><small>Built for Zambia and the world.</small></div></footer>
+</body></html>
