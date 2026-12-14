@@ -1,0 +1,2 @@
+# PICKD
+Affiliate website 
